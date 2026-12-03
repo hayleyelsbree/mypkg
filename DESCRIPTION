@@ -8,3 +8,12 @@ License: MIT + file LICENSE
 Config/roxygen2/version: 8.1.2
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
+Imports: 
+    dplyr,
+    RColorBrewer,
+    rlang,
+    tidytext,
+    wordcloud
+Depends: 
+    R (>= 3.5)
+LazyData: true
