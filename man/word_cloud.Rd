@@ -2,19 +2,21 @@
 % Please edit documentation in R/word_cloud.R
 \name{word_cloud}
 \alias{word_cloud}
-\title{Count missing values in each column}
+\title{Create a word cloud from a text column}
 \usage{
 word_cloud(df, column)
 }
 \arguments{
-\item{data}{A text column in a data frame.}
+\item{df}{A data frame containing a column of text.}
+
+\item{column}{A string giving the name of the text column in \code{df}.}
 }
 \value{
-A word cloud.
+Draws a word cloud (called for its side effect).
 }
 \description{
-Count missing values in each column
+Create a word cloud from a text column
 }
 \examples{
-word_cloud(imdb)
+word_cloud(ds_salaries, "job_title")
 }

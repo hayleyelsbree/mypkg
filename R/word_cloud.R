@@ -1,11 +1,12 @@
-#' Count missing values in each column
+#' Create a word cloud from a text column
 #'
-#' @param data A text column in a data frame.
-#' @return A word cloud.
+#' @param df A data frame containing a column of text.
+#' @param column A string giving the name of the text column in `df`.
+#' @return Draws a word cloud (called for its side effect).
+#' @importFrom stopwords stopwords
 #' @export
 #' @examples
-#' word_cloud(imdb)
-
+#' word_cloud(ds_salaries, "job_title")
 word_cloud <- function(df, column)
 {
   pal <- RColorBrewer::brewer.pal(8, "Dark2")

@@ -18,14 +18,15 @@ knitr::opts_chunk$set(
 <!-- badges: start -->
 <!-- badges: end -->
 
-The goal of mypkg is to ...
+The goal of mypkg is to create a wordcloud from a column of text in a data frame.
 
 ## Installation
 
 You can install the development version of mypkg like so:
 
-``` r
-# FILL THIS IN! HOW CAN PEOPLE INSTALL YOUR DEV PACKAGE?
+```r
+install.packages("pak")
+pak::pak("hayleyelsbree/mypkg")
 ```
 
 ## Example
@@ -34,7 +35,7 @@ This is a basic example which shows you how to solve a common problem:
 
 ```{r example}
 library(mypkg)
-## basic example code
+word_cloud(ds_salaries, "job_title")
 ```
 
 What is special about using `README.Rmd` instead of just `README.md`? You can include R chunks like so:

@@ -1,6 +1,6 @@
 Package: mypkg
 Title: Generate Word Cloud
-Version: 0.0.0.9000
+Version: 0.1.0
 Authors@R: 
     person("Hayley", "Elsbree", , "helsbree@bryant.edu", role = c("aut", "cre"))
 Description: This package takes a text column from a data frame and generates a word cloud.
@@ -12,6 +12,7 @@ Imports:
     dplyr,
     RColorBrewer,
     rlang,
+    stopwords,
     tidytext,
     wordcloud
 Depends: 
